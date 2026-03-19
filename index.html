@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Carter Photography</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+
+</head>
+
+<body class="bg-black text-white font-sans">
+
+    <!-- Navbar -->
+
+    <header class="fixed w-full top-0 bg-black/80 backdrop-blur z-50">
+
+        <div class="max-w-7xl mx-auto flex justify-between items-center p-5">
+
+            <h1 class="text-2xl font-bold tracking-wider">
+                Alex Carter
+            </h1>
+
+            <nav class="hidden md:flex space-x-8 text-gray-300">
+
+                <a href="#home" class="hover:text-white">Home</a>
+                <a href="#portfolio" class="hover:text-white">Portfolio</a>
+                <a href="#about" class="hover:text-white">About</a>
+                <a href="#contact" class="hover:text-white">Contact</a>
+
+            </nav>
+
+            <button id="menuBtn" class="md:hidden text-2xl">
+                ☰
+            </button>
+
+        </div>
+
+        <div id="mobileMenu" class="hidden flex-col text-center pb-6 md:hidden">
+
+            <a href="#home" class="py-2">Home</a>
+            <a href="#portfolio" class="py-2">Portfolio</a>
+            <a href="#about" class="py-2">About</a>
+            <a href="#contact" class="py-2">Contact</a>
+
+        </div>
+
+    </header>
+
+
+    <!-- Hero Section -->
+
+    <section id="home" class="h-screen bg-cover bg-center flex items-center justify-center text-center"
+        style="background-image:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee')">
+
+        <div class="bg-black/60 p-10 rounded-lg">
+
+            <h2 class="text-5xl font-bold mb-4">
+                Capturing Moments That Last Forever
+            </h2>
+
+            <p class="text-gray-300 mb-6">
+                Professional photography for weddings, portraits and events
+            </p>
+
+            <a href="#portfolio" class="bg-white text-black px-6 py-3 rounded hover:bg-gray-200 transition">
+                View Portfolio
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Portfolio -->
+
+   <section id="portfolio" class="py-20 bg-black">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <h3 class="text-3xl font-bold mb-12 text-center">
+            Portfolio
+        </h3>
+
+        <div class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+
+            <div class="overflow-hidden rounded-lg">
+                <img src="https://images.unsplash.com/photo-1519741497674-611481863552"
+                    class="w-full h-60 object-cover transition duration-500 hover:scale-110">
+            </div>
+
+            <div class="overflow-hidden rounded-lg">
+                <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e"
+                    class="w-full h-60 object-cover transition duration-500 hover:scale-110">
+            </div>
+
+            <div class="overflow-hidden rounded-lg">
+                <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470"
+                    class="w-full h-60 object-cover transition duration-500 hover:scale-110">
+            </div>
+
+            <div class="overflow-hidden rounded-lg">
+                <img src="https://images.unsplash.com/photo-1521336575822-6da63fb45455"
+                    class="w-full h-60 object-cover transition duration-500 hover:scale-110">
+            </div>
+
+            <div class="overflow-hidden rounded-lg">
+                <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429"
+                    class="w-full h-60 object-cover transition duration-500 hover:scale-110">
+            </div>
+
+            <div class="overflow-hidden rounded-lg">
+                <img src="https://images.unsplash.com/photo-1487412912498-0447578fcca8"
+                    class="w-full h-60 object-cover transition duration-500 hover:scale-110">
+            </div>
+
+            <div class="overflow-hidden rounded-lg">
+                <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7"
+                    class="w-full h-60 object-cover transition duration-500 hover:scale-110">
+            </div>
+
+            <div class="overflow-hidden rounded-lg">
+                <img src="https://images.unsplash.com/photo-1504208434309-cb69f4fe52b0"
+                    class="w-full h-60 object-cover transition duration-500 hover:scale-110">
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- About -->
+
+    <section id="about" class="py-20 bg-gray-900">
+
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-10 items-center">
+
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2" class="rounded-xl">
+
+            <div>
+
+                <h3 class="text-3xl font-bold mb-4">
+                    About Me
+                </h3>
+
+                <p class="text-gray-300 mb-4">
+
+                    I am a professional photographer with over 8 years of experience capturing beautiful moments. My
+                    passion is turning real emotions into timeless memories.
+
+                </p>
+
+                <p class="text-gray-300">
+
+                    My style focuses on natural lighting, storytelling, and authentic emotions that make every
+                    photograph unique.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Services -->
+
+    <section class="py-20">
+
+        <div class="max-w-7xl mx-auto px-6 text-center">
+
+            <h3 class="text-3xl font-bold mb-12">
+                Services
+            </h3>
+
+            <div class="grid md:grid-cols-4 gap-8">
+
+                <div class="bg-gray-900 p-6 rounded-xl hover:scale-105 transition">
+                    <div class="text-3xl mb-4">💍</div>
+                    <h4 class="text-xl font-semibold">Wedding Photography</h4>
+                    <p class="text-gray-400 mt-2">
+                        Capturing the most special moments of your big day.
+                    </p>
+                </div>
+
+                <div class="bg-gray-900 p-6 rounded-xl hover:scale-105 transition">
+                    <div class="text-3xl mb-4">🎉</div>
+                    <h4 class="text-xl font-semibold">Event Photography</h4>
+                    <p class="text-gray-400 mt-2">
+                        Professional coverage for events and celebrations.
+                    </p>
+                </div>
+
+                <div class="bg-gray-900 p-6 rounded-xl hover:scale-105 transition">
+                    <div class="text-3xl mb-4">📷</div>
+                    <h4 class="text-xl font-semibold">Portrait Shoots</h4>
+                    <p class="text-gray-400 mt-2">
+                        Creative portrait photography sessions.
+                    </p>
+                </div>
+
+                <div class="bg-gray-900 p-6 rounded-xl hover:scale-105 transition">
+                    <div class="text-3xl mb-4">🏢</div>
+                    <h4 class="text-xl font-semibold">Commercial Photography</h4>
+                    <p class="text-gray-400 mt-2">
+                        Professional photography for brands and products.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Testimonials -->
+
+    <section class="py-20 bg-gray-900 text-center">
+
+        <h3 class="text-3xl font-bold mb-12">
+            What Clients Say
+        </h3>
+
+        <div class="max-w-xl mx-auto">
+
+            <p id="testimonialText" class="text-gray-300 text-lg"></p>
+
+            <h4 id="clientName" class="mt-4 font-semibold"></h4>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact -->
+
+    <section id="contact" class="py-20">
+
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-10">
+
+            <div>
+
+                <h3 class="text-3xl font-bold mb-6">
+                    Contact Me
+                </h3>
+
+                <form class="space-y-4">
+
+                    <input type="text" placeholder="Name" class="w-full p-3 rounded bg-gray-900">
+
+                    <input type="email" placeholder="Email" class="w-full p-3 rounded bg-gray-900">
+
+                    <textarea placeholder="Message" class="w-full p-3 rounded bg-gray-900"></textarea>
+
+                    <button class="bg-white text-black px-6 py-3 rounded">
+                        Send Message
+                    </button>
+
+                </form>
+
+            </div>
+
+            <div>
+
+                <p class="mb-3 text-gray-300">
+                    📞 +91 9876543210
+                </p>
+
+                <p class="mb-6 text-gray-300">
+                    📧 alex@email.com
+                </p>
+
+                <div class="flex gap-4">
+
+                    <a href="#">Instagram</a>
+                    <a href="#">Facebook</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer class="bg-black border-t border-gray-800 py-10 text-center">
+
+        <h4 class="text-lg font-semibold mb-4">
+            Alex Carter Photography
+        </h4>
+
+        <div class="flex justify-center gap-6 mb-4">
+
+            <a href="#">Home</a>
+            <a href="#">Portfolio</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+
+        </div>
+
+        <p class="text-gray-500 text-sm">
+            © 2026 Alex Carter Photography. All rights reserved.
+        </p>
+
+        <p class="text-gray-500 text-sm mt-2">
+            Developed by Code Work Technologies Team
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+
+    <script>
+
+        const menuBtn = document.getElementById("menuBtn")
+        const mobileMenu = document.getElementById("mobileMenu")
+
+        menuBtn.addEventListener("click", () => {
+
+            mobileMenu.classList.toggle("hidden")
+
+        })
+
+        const testimonials = [
+
+            {
+                text: "Absolutely amazing photographer. Our wedding photos turned out perfect!",
+                name: "Rahul & Priya"
+            },
+
+            {
+                text: "Professional, creative and very friendly. Highly recommended!",
+                name: "Aman Verma"
+            },
+
+            {
+                text: "Captured our event beautifully. The photos were stunning.",
+                name: "Neha Sharma"
+            }
+
+        ]
+
+        let index = 0
+
+        function showTestimonial() {
+
+            document.getElementById("testimonialText").innerText =
+                testimonials[index].text
+
+            document.getElementById("clientName").innerText =
+                testimonials[index].name
+
+            index++
+
+            if (index >= testimonials.length) {
+
+                index = 0
+
+            }
+
+        }
+
+        setInterval(showTestimonial, 4000)
+
+        showTestimonial()
+
+    </script>
+
+
+</body>
+
+</html>
